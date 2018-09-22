@@ -11,4 +11,4 @@
 ![uc4h-uartbridge-v004-params](https://user-images.githubusercontent.com/6089567/45915010-9f597780-be4d-11e8-8a6c-48c607b73c0f.jpg)
 
 ### UC4H FunThing
-![uc4h-funthing-v003-params](https://user-images.githubusercontent.com/6089567/45917309-6da7d700-be74-11e8-8596-8a6464850806.jpg)
+![uc4h-funthing-v003-params](https://user-images.githubusercontent.com/6089567/45918946-c97f5980-be8e-11e8-92e0-988c2cff3135.jpg)
